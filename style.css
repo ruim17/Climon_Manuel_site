@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    /* background-color: #1b1c25; */
+    background-image: url('nguyen-hung-FktPF6cwIWo-unsplash.jpg');
+    background-size: cover;
+    background-position: center center;
+    color: white;
+    font-family: Arial, sans-serif;
+    }
+
+
+
+#menu {
+    display: flex;                 
+    justify-content: space-between;
+    align-items: center; 
+    font-size: 18px;
+    height: 90px;
+    justify-content: space-between;
+    background-color: white;
+    color:black;
+    margin-bottom: 50px;
+}
+img{
+   
+}
+
+
+#links{
+    color: black;
+    text-decoration: none;
+    margin: 20px ;
+    justify-content: space-between;
+
+    
+}
+
+
+#conteudo {
+    display: flex;                  
+    padding: 60px 40px;
+}
+
+
+
+#titulo{
+    margin: 20px;
+}
+
+
+
+
+#a2{
+    color: black;
+    text-decoration: none;
+    margin: 20px;
+}
+
+#a4{
+    color: black;
+    text-decoration: none;
+    margin: 20px;
+}
+#a5{
+    text-decoration: none;
+    margin: 20px;
+    color:black;
+}
+
+
+.img1{
+    width: 60px;
+    /* margin-top: ; */
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+}
